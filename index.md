@@ -1,79 +1,163 @@
-# Privacy Policy for Page Refresh EXtra
+Privacy Policy for Page Refresh EXtra
 
-Last updated: July 20, 2026
+Effective date: July 20, 2026Last updated: July 20, 2026
 
-Page Refresh EXtra is a Chrome extension that automatically refreshes user-selected browser tabs and monitors pages for changes, specified text, captchas, and loading errors.
+1. Overview
 
-## Information Processed by the Extension
+Page Refresh EXtra is a Chrome extension that automatically refreshes user-selected tabs and detects page changes, specified text, missing text, captchas, rate limits, and other configured conditions.
 
-When the user enables monitoring on a tab, Page Refresh EXtra may locally process:
+This Privacy Policy explains how the extension handles information. Page Refresh EXtra is designed to operate locally within the user's browser.
 
-- The URL and title of the monitored tab
-- Visible text and form-field content on the monitored webpage
-- User-specified text to find or monitor
-- Page-change comparison data
-- Refresh intervals and monitoring preferences
-- Saved profiles and extension settings
-- Scroll position for restoration after a refresh
+2. Information Handling
 
-This information is processed only to provide the extension’s page-refreshing, monitoring, notification, and settings features.
+The developer does not collect, receive, transmit, sell, or share personal information, browsing activity, or website content.
 
-## Local Storage
+To provide its features, the extension locally processes:
 
-Extension settings and user-created profiles are stored locally using Chrome’s extension storage.
+Visible text and form-field content on an enabled webpage.
 
-Temporary monitoring information may be stored in the active tab’s session storage or Chrome’s temporary session storage. This information is used to continue monitoring across page refreshes and is removed when monitoring stops, the tab is closed, the extension is reloaded, or Chrome is restarted, depending on the type of information.
+The URL, title, and hostname of enabled tabs.
 
-## Data Transmission
+Text entered by the user for text detection.
 
-Page Refresh EXtra does not transmit monitored page content, browsing activity, saved profiles, text queries, or extension settings to the developer or to an external server.
+Refresh intervals, presets, notification preferences, and other extension settings.
 
-The extension does not use analytics, advertising trackers, or telemetry services.
+Temporary page-text baselines used to detect changes after a refresh.
 
-## Data Sharing
+Temporary scroll-position information used for scroll restoration.
 
-Page Refresh EXtra does not sell, rent, trade, or share user data with third parties.
+This information is processed only within the user's browser and is not transmitted to the developer or an external server.
 
-System notifications are created locally through Chrome when the user enables Windows notifications.
+3. Local Storage
 
-## PayPal Donation Link
+Page Refresh EXtra uses Chrome's local storage to save:
 
-The extension contains an optional PayPal donation link. PayPal is opened only when the user explicitly clicks the donation button.
+User-created presets.
 
-Page Refresh EXtra does not automatically send monitored page content, extension settings, or browsing activity to PayPal. Use of PayPal is governed by PayPal’s own privacy policy.
+Refresh intervals and ranges.
 
-## Permissions
+Detection settings.
 
-Page Refresh EXtra uses Chrome permissions only to provide its user-facing features:
+Notification and sound preferences.
 
-- Notifications are used for optional detection alerts.
-- Power access is used for the optional prevent-system-sleep feature.
-- Scripting and host access allow the extension to monitor user-selected webpages.
-- Storage is used for profiles, preferences, and active timer information.
-- Tab access is used to refresh, identify, list, and optionally focus monitored tabs.
+Timer display preferences.
 
-## Data Retention and Deletion
+The last selected profile and other extension preferences.
 
-Users can delete saved profiles or reset extension settings from the extension popup.
+Temporary information about active refresh timers, including tab titles and URLs, is stored in Chrome's session storage. Temporary monitoring information may also be stored in the enabled tab's session storage so monitoring can continue across same-site reloads.
 
-Stopping a refresh timer removes its active monitoring configuration. Uninstalling the extension removes information stored in Chrome’s extension storage. Temporary tab information is also removed when its associated browser session ends.
+Saved settings remain on the user's device until they are reset, deleted, the extension's data is cleared, or the extension is uninstalled. Temporary session information is removed when monitoring is disabled or the relevant browser session ends.
 
-## Security
+4. Website Access
 
-All executable JavaScript, CSS, icons, and sounds are included in the extension package. Page Refresh EXtra does not download or execute remotely hosted code.
+Page Refresh EXtra uses Chrome's activeTab permission. This provides temporary access only after the user explicitly enables the extension on the current tab or invokes its configured keyboard shortcut.
 
-## Chrome Web Store Limited Use
+The extension does not request permanent access to every website. Access is limited to the enabled tab and is removed when the tab navigates to a different website or is closed.
 
-The use of information received from Chrome APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.
+Website access is used only to:
 
-User data is used only to provide and improve the extension’s disclosed page-refreshing and monitoring functionality. It is not used for advertising, profiling, creditworthiness, or unrelated purposes.
+Refresh the enabled page.
 
-## Changes to This Policy
+Display the on-page countdown.
 
-This privacy policy may be updated if the extension’s features or data-handling practices change. The latest version will remain available at this URL.
+Detect meaningful page changes.
 
-## Contact
+Search for user-specified text.
 
-For privacy-related questions, contact:
+Detect missing text.
 
-StriK3FoRC3@web.de
+Detect likely captchas, verification pages, and rate-limit errors.
+
+Restore the previous scroll position.
+
+Detect user interaction when that option is enabled.
+
+Page Refresh EXtra cannot run on Chrome-protected pages such as chrome:// pages or the Chrome Web Store.
+
+5. Chrome Permissions
+
+Page Refresh EXtra uses the following Chrome permissions:
+
+activeTab: Provides temporary access to the current tab after an explicit user action.
+
+scripting: Loads the extension's local monitoring script into an explicitly enabled tab.
+
+storage: Saves settings, presets, and temporary active-timer information locally.
+
+notifications: Displays optional Chrome or Windows notifications when a configured detection condition occurs.
+
+power: Optionally prevents the system from sleeping while an active refresh timer is running.
+
+The extension does not use remote code. All executable code and notification sounds are included in the installed extension package.
+
+6. Notifications
+
+When system notifications are enabled, Page Refresh EXtra sends a general detection message through Chrome's notification system, such as:
+
+Page change detected.
+
+Text found.
+
+Text missing.
+
+Captcha or error detected.
+
+These notifications are generated locally. The watched text and full website content are not included in system notifications.
+
+7. Third-Party Services
+
+Page Refresh EXtra does not include analytics, advertising, tracking, telemetry, or third-party data-collection services.
+
+The extension contains an optional PayPal donation link. PayPal is opened only when the user explicitly clicks the donation button. Any information processed after visiting PayPal is governed by PayPal's own privacy practices and is outside the operation of Page Refresh EXtra.
+
+8. Data Sharing and Sale
+
+Page Refresh EXtra does not:
+
+Sell user data.
+
+Share user data with advertisers or data brokers.
+
+Transfer website content to the developer.
+
+Use data for personalized advertising.
+
+Use data for creditworthiness or lending purposes.
+
+Allow the developer or other people to read monitored website content.
+
+9. Data Security
+
+All extension processing and storage take place locally within Chrome using browser-provided APIs and storage mechanisms. Page Refresh EXtra does not operate an external server and does not transmit monitored content over the internet.
+
+10. User Control and Data Deletion
+
+Users can stop monitoring a tab at any time using the extension's Disable button or the cancel button in the active-timers section.
+
+Users can delete locally stored information by:
+
+Deleting individual presets.
+
+Using the Reset Settings button.
+
+Clearing the extension's data through Chrome.
+
+Uninstalling Page Refresh EXtra.
+
+11. Children’s Privacy
+
+Page Refresh EXtra does not knowingly collect personal information from children or any other users. No user information is transmitted to the developer.
+
+12. Chrome Web Store Limited Use Disclosure
+
+Page Refresh EXtra's use of information received from Chrome APIs complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.
+
+Information accessed through Chrome permissions is used only to provide the extension's user-facing page-refreshing, monitoring, detection, notification, and configuration features.
+
+13. Changes to This Privacy Policy
+
+This Privacy Policy may be updated when Page Refresh EXtra's features, permissions, or legal requirements change. Updates will be published at the same Privacy Policy URL with a revised “Last updated” date.
+
+14. Contact
+
+For privacy questions regarding Page Refresh EXtra, contact the developer at: StriK3FoRC3@web.de
