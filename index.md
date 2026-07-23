@@ -1,12 +1,12 @@
-Privacy Policy for Page Refresh EXtra
+Privacy Policy for Auto Refresh EXtra
 
 Effective date: July 20, 2026Last updated: July 20, 2026
 
 1. Overview
 
-Page Refresh EXtra is a Chrome extension that automatically refreshes user-selected tabs and detects page changes, specified text, missing text, captchas, rate limits, and other configured conditions.
+Auto Refresh EXtra is a Chrome extension that automatically refreshes user-selected tabs and detects page changes, specified text, missing text, captchas, rate limits, and other configured conditions.
 
-This Privacy Policy explains how the extension handles information. Page Refresh EXtra is designed to operate locally within the user's browser.
+This Privacy Policy explains how the extension handles information. Auto Refresh EXtra is designed to operate locally within the user's browser.
 
 2. Information Handling
 
@@ -30,7 +30,7 @@ This information is processed only within the user's browser and is not transmit
 
 3. Local Storage
 
-Page Refresh EXtra uses Chrome's local storage to save:
+Auto Refresh EXtra uses Chrome's local storage to save:
 
 User-created presets.
 
@@ -50,7 +50,7 @@ Saved settings remain on the user's device until they are reset, deleted, the ex
 
 4. Website Access
 
-Page Refresh EXtra uses Chrome's activeTab permission. This provides temporary access only after the user explicitly enables the extension on the current tab or invokes its configured keyboard shortcut.
+Auto Refresh EXtra uses Chrome's activeTab permission. This provides temporary access only after the user explicitly enables the extension on the current tab or invokes its configured keyboard shortcut.
 
 The extension does not request permanent access to every website. Access is limited to the enabled tab and is removed when the tab navigates to a different website or is closed.
 
@@ -72,11 +72,11 @@ Restore the previous scroll position.
 
 Detect user interaction when that option is enabled.
 
-Page Refresh EXtra cannot run on Chrome-protected pages such as chrome:// pages or the Chrome Web Store.
+Auto Refresh EXtra cannot run on Chrome-protected pages such as chrome:// pages or the Chrome Web Store.
 
 5. Chrome Permissions
 
-Page Refresh EXtra uses the following Chrome permissions:
+Auto Refresh EXtra uses the following Chrome permissions:
 
 activeTab: Provides temporary access to the current tab after an explicit user action.
 
@@ -92,7 +92,7 @@ The extension does not use remote code. All executable code and notification sou
 
 6. Notifications
 
-When system notifications are enabled, Page Refresh EXtra sends a general detection message through Chrome's notification system, such as:
+When system notifications are enabled, Auto Refresh EXtra sends a general detection message through Chrome's notification system, such as:
 
 Page change detected.
 
@@ -106,13 +106,13 @@ These notifications are generated locally. The watched text and full website con
 
 7. Third-Party Services
 
-Page Refresh EXtra does not include analytics, advertising, tracking, telemetry, or third-party data-collection services.
+Auto Refresh EXtra does not include analytics, advertising, tracking, telemetry, or third-party data-collection services.
 
-The extension contains an optional PayPal donation link. PayPal is opened only when the user explicitly clicks the donation button. Any information processed after visiting PayPal is governed by PayPal's own privacy practices and is outside the operation of Page Refresh EXtra.
+The extension contains an optional PayPal donation link. PayPal is opened only when the user explicitly clicks the donation button. Any information processed after visiting PayPal is governed by PayPal's own privacy practices and is outside the operation of Auto Refresh EXtra.
 
 8. Data Sharing and Sale
 
-Page Refresh EXtra does not:
+Auto Refresh EXtra does not:
 
 Sell user data.
 
@@ -128,7 +128,7 @@ Allow the developer or other people to read monitored website content.
 
 9. Data Security
 
-All extension processing and storage take place locally within Chrome using browser-provided APIs and storage mechanisms. Page Refresh EXtra does not operate an external server and does not transmit monitored content over the internet.
+All extension processing and storage take place locally within Chrome using browser-provided APIs and storage mechanisms. Auto Refresh EXtra does not operate an external server and does not transmit monitored content over the internet.
 
 10. User Control and Data Deletion
 
@@ -142,22 +142,22 @@ Using the Reset Settings button.
 
 Clearing the extension's data through Chrome.
 
-Uninstalling Page Refresh EXtra.
+Uninstalling Auto Refresh EXtra.
 
 11. Children’s Privacy
 
-Page Refresh EXtra does not knowingly collect personal information from children or any other users. No user information is transmitted to the developer.
+Auto Refresh EXtra does not knowingly collect personal information from children or any other users. No user information is transmitted to the developer.
 
 12. Chrome Web Store Limited Use Disclosure
 
-Page Refresh EXtra's use of information received from Chrome APIs complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.
+Auto Refresh EXtra's use of information received from Chrome APIs complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.
 
 Information accessed through Chrome permissions is used only to provide the extension's user-facing page-refreshing, monitoring, detection, notification, and configuration features.
 
 13. Changes to This Privacy Policy
 
-This Privacy Policy may be updated when Page Refresh EXtra's features, permissions, or legal requirements change. Updates will be published at the same Privacy Policy URL with a revised “Last updated” date.
+This Privacy Policy may be updated when Auto Refresh EXtra's features, permissions, or legal requirements change. Updates will be published at the same Privacy Policy URL with a revised “Last updated” date.
 
 14. Contact
 
-For privacy questions regarding Page Refresh EXtra, contact the developer at: StriK3FoRC3@web.de
+For privacy questions regarding Auto Refresh EXtra, contact the developer at: StriK3FoRC3@web.de
